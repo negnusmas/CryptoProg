@@ -1,0 +1,11 @@
+PROJECT_NAME           = "CryptoProg"
+PROJECT_BRIEF          = "SHA-256 and AES-256-CBC using Crypto++"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = hash cipher
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.hpp *.cpp
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+HAVE_DOT               = NO
